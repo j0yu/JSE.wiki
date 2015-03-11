@@ -6,3 +6,4 @@
 # Configuring it
 * [Commands/Actions](https://github.com/j0yu/JSE/wiki/Commands)
 * [Shelf Item Set-up/Usage](https://github.com/j0yu/JSE/wiki/Shelf-Item)
+* [Keyboard Shortcut setup](https://github.com/j0yu/JSE/wiki/Keyboard-Shortcut)
