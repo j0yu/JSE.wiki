@@ -25,7 +25,7 @@ Keys | Command
 7. `Assign New Hotkey` / Set your own keybaord shortcuts e.g. `F7`, the press `Assingn`
    * Press the `Query` button to see if the keyboard shortcut is already taken
    * Press the `Current Hotkeys`/`List All` button to see a list of unassigned buttons on the right hand side of the `List Hotkeys` Window
-8. Repeat from and including _setp 2_ to and including _step 7_ for the **Dockable version**, **Debug mode for windowed**, **Debug mode for dockable**, **WipeOptionVars**, **WipeJSEfiles** and **Clean and Reload JSE Module** scripts (see [Commands](https://github.com/j0yu/JSE/wiki/Commands))
+8. Repeat from and including _setp 2_ to and including _step 7_ for other [launch scripts](https://github.com/j0yu/JSE/wiki/Commands#launch-scripts) and maybe even the [debug functions and scripts](https://github.com/j0yu/JSE/wiki/Commands))
 
 # Usage
 Press the keys you assigned!
