@@ -16,12 +16,12 @@ JSE.run()
 import JSE
 JSE.run(1)
 ```
-#####Debug mode for windowed
+#####_:wrench: Debug mode for windowed :wrench:_
 ```python
 import JSE
 JSE.run(0,JSE.logging.DEBUG)
 ```
-#####Debug mode for dockable
+#####_:wrench: Debug mode for dockable :wrench:_
 ```python
 import JSE
 JSE.run(1,JSE.logging.DEBUG)
@@ -60,7 +60,7 @@ _[Back to top :arrow_up_small: (may need to refresh)](https://github.com/j0yu/JS
 
 ---
 
-# Debug: 
+# :wrench: Debug :wrench: 
 #####WipeOptionVars
 ```python
 import JSE
