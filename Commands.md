@@ -3,8 +3,6 @@
    1. [Parameters for `run()` explained](https://github.com/j0yu/JSE/wiki/Commands#parameters-for-run-explained)
    1. [Severity Levels examples](https://github.com/j0yu/JSE/wiki/Commands#severity-levels-examples)
 1. **[Debug Scripts/Functions](https://github.com/j0yu/JSE/wiki/Commands#debug)**
-   1. [Parameters for `run()` explained]()
-   1. [Severity Levels examples]()
 
 # Launch Scripts
 #####Standard windowed
@@ -89,6 +87,3 @@ This removed the bytecode that Python generates for JSE then reloads the JSE Mod
 
 
 _[Back to top :arrow_up_small: (may need to refresh)](https://github.com/j0yu/JSE/wiki/Commands#contents)_
-
----
-_end_
