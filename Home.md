@@ -1,20 +1,5 @@
 # Welcome to the JSE wiki!
-===
-
 ### Curent status: _Unstable pre-alpha_
-
-
-
-
-Launching it (Simple)
-===
-
-3. Open Maya
-4. Run in Maya script editor (in Python)
-```python
-import JSE
-JSE.run()
-```
 
 Additional Configuration e.g. dockable and debug
 ===
