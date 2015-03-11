@@ -1,12 +1,12 @@
 
 # [[Home|https://github.com/j0yu/JSE/wiki]]
-### :star: Essentials :star: 
+### :star: Essentials
 * [Installation](https://github.com/j0yu/JSE/wiki/Installation)
 * [Launching it](https://github.com/j0yu/JSE/wiki/Launch)
 
 
 
-### :wrench: Configuring and setups :wrench: 
+### :wrench: Configuring and setups
 * [**Commands/Actions**](https://github.com/j0yu/JSE/wiki/Commands)
    * [Launch Scripts] (https://github.com/j0yu/JSE/wiki/Commands#launch-scripts)
    * [Debug] (https://github.com/j0yu/JSE/wiki/Commands#wrench-debug-wrench)
