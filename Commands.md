@@ -86,7 +86,6 @@ reload(JSE)
 
 This removed the bytecode that Python generates for JSE then reloads the JSE Module, compiling a new `JSE.pyc` bytecode which Maya Python then uses to run the JSE script editor. This forces a new compilation of the `JSE.py` source code file and especially useful when debugging as `reload()` can load from the existing `.pyc` file instead of compiling a new one from (your modified) source code `.py` file.
 
----
 
 ## Combined wipe then reload script
 
