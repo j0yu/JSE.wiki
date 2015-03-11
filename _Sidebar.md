@@ -1,9 +1,14 @@
-# Navigation
 
-* ## [Installation](https://github.com/j0yu/JSE/wiki/Installation)
-* ## [Launching it](https://github.com/j0yu/JSE/wiki/Launch)
+# [[Home|https://github.com/j0yu/JSE/wiki]]
+### :star: Essentials :star: 
+* [Installation](https://github.com/j0yu/JSE/wiki/Installation)
+* [Launching it](https://github.com/j0yu/JSE/wiki/Launch)
 
-# Configuring it
-* ## [Commands/Actions](https://github.com/j0yu/JSE/wiki/Commands)
-* ### [Shelf Item Set-up/Usage](https://github.com/j0yu/JSE/wiki/Shelf-Item)
-* ### [Keyboard Shortcut setup](https://github.com/j0yu/JSE/wiki/Keyboard-Shortcut)
+
+
+### :wrench: Configuring and setups :wrench: 
+* [**Commands/Actions**](https://github.com/j0yu/JSE/wiki/Commands)
+   * [Launch Scripts] (https://github.com/j0yu/JSE/wiki/Commands#launch-scripts)
+   * [Debug] (https://github.com/j0yu/JSE/wiki/Commands#wrench-debug-wrench)
+* [_Shelf Item Set-up/Usage_](https://github.com/j0yu/JSE/wiki/Shelf-Item)
+* [_Keyboard Shortcut setup_](https://github.com/j0yu/JSE/wiki/Keyboard-Shortcut)
