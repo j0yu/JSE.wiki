@@ -4,4 +4,5 @@
 * [Launching it](https://github.com/j0yu/JSE/wiki/Launch)
 
 # Configuring it
-* [Commands/Actions]()
+* [Commands/Actions](https://github.com/j0yu/JSE/wiki/Commands)
+* [Shelf Item Set-up/Usage](https://github.com/j0yu/JSE/wiki/ShelfItem)
