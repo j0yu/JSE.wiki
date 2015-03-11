@@ -85,5 +85,20 @@ reload(JSE)
 
 This removed the bytecode that Python generates for JSE then reloads the JSE Module, compiling a new `JSE.pyc` bytecode which Maya Python then uses to run the JSE script editor. This forces a new compilation of the `JSE.py` source code file and especially useful when debugging as `reload()` can load from the existing `.pyc` file instead of compiling a new one from (your modified) source code `.py` file.
 
+---
+
+## Combined refresh/wipe script would be
+
+So combining a the scripts to one and setting turning on the debug messages, the combined script would be:
+
+```python
+import JSE
+JSE.logger.setLevel(JSE.logging.DEBUG)
+JSE.wipeOptionVars()
+JSE.wipeJSEfiles()
+JSE.c.sysFile( JSE.melEval("getenv MAYA_APP_DIR")+"/scripts/JSE.pyc", delete=True )
+reload(JSE)
+```
+
 
 _[Back to top :arrow_up_small: (may need to refresh)](https://github.com/j0yu/JSE/wiki/Commands#contents)_
