@@ -1,8 +1,8 @@
 # Contents
-1. **[Launch Scripts]()**
-   1. [Parameters for `run()` explained]()
-   1. [Severity Levels examples]()
-1. **[Debug Scripts/Functions]()**
+1. **[Launch Scripts](https://github.com/j0yu/JSE/wiki/Commands#launch-scripts)**
+   1. [Parameters for `run()` explained](https://github.com/j0yu/JSE/wiki/Commands#parameters-for-run-explained)
+   1. [Severity Levels examples](https://github.com/j0yu/JSE/wiki/Commands#severity-levels-examples)
+1. **[Debug Scripts/Functions](https://github.com/j0yu/JSE/wiki/Commands#debug)**
    1. [Parameters for `run()` explained]()
    1. [Severity Levels examples]()
 
@@ -28,6 +28,9 @@ import JSE
 JSE.run(1,JSE.logging.DEBUG)
 ```
 
+
+_[Back to top :arrow_up_small: ](https://github.com/j0yu/JSE/wiki/Commands#contents)_
+
 ---
 
 ### Parameters for `run()` explained
@@ -40,6 +43,11 @@ Parameter | Value | Usage
  | True |  Attaches the custom UI window in a [dockable control](http://help.autodesk.com/cloudhelp/2015/ENU/Maya-Tech-Docs/CommandsPython/dockControl.html) within the Maya application which can be snapped into the main interface's window (behaving much like, for example, the attribute editor)
 `loggingLevel` (integer) | 20 (default, [enumerated as INFO](https://docs.python.org/2/library/logging.html#logging-levels)) | Amount of output messages the script editor should print to [cmdScrollFieldReporter or script output](http://help.autodesk.com/cloudhelp/2015/ENU/Maya-Tech-Docs/CommandsPython/cmdScrollFieldReporter.html). The various "severity" levels [can be found here](https://docs.python.org/2/library/logging.html#logging-levels) 
 
+
+_[Back to top :arrow_up_small: ](https://github.com/j0yu/JSE/wiki/Commands#contents)_
+
+---
+
 ### Severity Levels examples
 Generally in my code, I use the "worded" severity levels e.g. `JSE.logging.ERROR` rather than `40` for readability. I used the logger to help me debug, passing in `JSE.logging.DEBUG` severity to see debug messages when I want to test code and `JSE.logging.INFO` to turn it off i.e. for typical user usage.
 
@@ -47,6 +55,11 @@ Severity Level (examples) | What happens
 ---------------|--------------
 `JSE.logging.ERROR` or `40` | Only messages **from the script editor's running processes** with severity level of **error** or above (i.e. **critical**) will be output (search for `logger.CRITICAL` in `JSE.py` for examples of messages)
 `10` or `JSE.logging.DEBUG` | Messages of severity level of `DEBUG` or higher is output, which there are a boat load of in order to help debug
+
+
+_[Back to top :arrow_up_small: ](https://github.com/j0yu/JSE/wiki/Commands#contents)_
+
+---
 
 # Debug: 
 #####WipeOptionVars
