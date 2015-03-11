@@ -1,22 +1,9 @@
 # Welcome to the JSE wiki!
 ===
 
-###_Curent status: Unstable pre-alpha_
+### Curent status: _Unstable pre-alpha_
 
-Installation
-===
 
-1. Download as zip (to the right! :arrow_right:)
-
-2. Extract `JSE.py` from the downloaded zip and place into the folder (typically):
-
-   (where `~` is your home directory/folder)  
-
-- Windows: `C:\Users\YourUserName\Documents\maya\scripts`
-- Mac OS X: `~/Library/Preferences/Autodesk/maya/scripts`
-- Linux: `~/maya/scripts` 
-
-or wherever you Maya scripts folder may be
 
 
 Launching it (Simple)
