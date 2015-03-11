@@ -15,17 +15,17 @@ Keys | Command
 ---
 
 #### Creating Keyboard Shortcuts
-1. `Maya Window Menu` / `Settings/Preferences` / `Hotkey Editor` (4th from top)
-2. Press the `New` button (middle right of thw window)
+1. `Maya Window Menu` :arrow_right: `Settings/Preferences` :arrow_right: `Hotkey Editor` (4th from top)
+2. Press the `New` button (middle right of the window)
 3. Name it `JSE` followed by **Standard windowed**
    * I suggest also setting `Category` to **User**
-4. `Language` / set to `Python`
+4. `Language` :arrow_right: set to `Python`
 5. Replace the script in the script section with that of the **Standard windowed** script (see [Launch Scripts](https://github.com/j0yu/JSE/wiki/Commands#launch-scripts))
 6. `Accept` (Right of the script section)
-7. `Assign New Hotkey` / Set your own keybaord shortcuts e.g. `F7`, the press `Assingn`
+7. `Assign New Hotkey` :arrow_right: Set your own keyboard shortcuts e.g. `F7`, the press `Assign`
    * Press the `Query` button to see if the keyboard shortcut is already taken
-   * Press the `Current Hotkeys`/`List All` button to see a list of unassigned buttons on the right hand side of the `List Hotkeys` Window
-8. Repeat from and including _setp 2_ to and including _step 7_ for other [launch scripts](https://github.com/j0yu/JSE/wiki/Commands#launch-scripts) and maybe even the [debug functions and scripts](https://github.com/j0yu/JSE/wiki/Commands))
+   * Press the `Current Hotkeys`:arrow_right:`List All` button to see a list of unassigned buttons on the right hand side of the `List Hotkeys` Window
+8. Repeat from and including _step 2_ to and including _step 7_ for other [launch scripts](https://github.com/j0yu/JSE/wiki/Commands#launch-scripts) and maybe even the [debug functions and scripts](https://github.com/j0yu/JSE/wiki/Commands))
 
 # Usage
 Press the keys you assigned!
