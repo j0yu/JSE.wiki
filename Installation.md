@@ -1,4 +1,4 @@
-1. Download as zip (to the right! :arrow_right:)
+1. [Click here to download ZIP](https://github.com/j0yu/JSE/archive/master.zip) (latest `master` branch)
 
 2. Extract `JSE.py` from the downloaded zip and place into the folder (typically):
 
