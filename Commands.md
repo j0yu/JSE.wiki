@@ -3,6 +3,7 @@
    1. [Parameters for `run()` explained](https://github.com/j0yu/JSE/wiki/Commands#parameters-for-run-explained)
    1. [Severity Levels examples](https://github.com/j0yu/JSE/wiki/Commands#severity-levels-examples)
 1. **[Debug Scripts/Functions](https://github.com/j0yu/JSE/wiki/Commands#debug)**
+   1. [Combined wipe then reload script](https://github.com/j0yu/JSE/wiki/Commands#combined-wipe-then-reload-script)
 
 # Launch Scripts
 #####Standard windowed
@@ -87,7 +88,7 @@ This removed the bytecode that Python generates for JSE then reloads the JSE Mod
 
 ---
 
-## Combined refresh/wipe script would be
+## Combined wipe then reload script
 
 So combining a the scripts to one and setting turning on the debug messages, the combined script would be:
 
