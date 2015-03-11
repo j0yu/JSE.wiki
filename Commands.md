@@ -79,9 +79,16 @@ JSE.wipeJSEfiles()
 This wipes the files in `maya/20XX(-x64)/prefs/JSE/` that are used by JSE i.e. the **text buffers** and **output snapshots**. This may be of help when debugging and trying to simulate a clean install/first run of JSE.
 
 
-#####Reload JSE Module:
+#####Clean and Reload JSE Module:
 ```python
+JSE.c.sysFile( JSE.melEval("getenv MAYA_APP_DIR")+"/scripts/JSE.pyc", delete=True )
 reload(JSE)
 ```
 
-This reloads the JSE Module (
+This removed the bytecode that Python generates for JSE then reloads the JSE Module, compiling a new `JSE.pyc` bytecode which Maya Python then uses to run the JSE script editor. This forces a new compilation of the `JSE.py` source code file and especially useful when debugging as `reload()` can load from the existing `.pyc` file instead of compiling a new one from (your modified) source code `.py` file.
+
+
+_[Back to top :arrow_up_small: (may need to refresh)](https://github.com/j0yu/JSE/wiki/Commands#contents)_
+
+---
+_end_
