@@ -1,10 +1,21 @@
 ### Current status: _Unstable pre-alpha_
 
-### :star: Essentials
-* [Installation](https://github.com/j0yu/JSE/wiki/Installation)
-* [Launching it](https://github.com/j0yu/JSE/wiki/Launch)
+## :star: Essentials
+* ### Installation [(more info here)](https://github.com/j0yu/JSE/wiki/Installation)
 
-### :wrench: Configuring and setups
+1. [Click here to download ZIP](https://github.com/j0yu/JSE/archive/master.zip) (latest `master` branch)
+2. Extract `JSE.py` from the downloaded zip and place into [Maya's script folder](https://github.com/j0yu/JSE/wiki/Installation)
+
+* ### Simple Launch [(full page here)](https://github.com/j0yu/JSE/wiki/Launch)
+
+1. Open Maya
+2. Run in Maya script editor (in Python)
+```python
+import JSE
+JSE.run()
+```
+
+## :wrench: Configuring and setups
 * [**Commands/Actions**](https://github.com/j0yu/JSE/wiki/Commands)
    * [Launch Scripts] (https://github.com/j0yu/JSE/wiki/Commands#launch-scripts)
    * [Debug] (https://github.com/j0yu/JSE/wiki/Commands#wrench-debug-wrench)
