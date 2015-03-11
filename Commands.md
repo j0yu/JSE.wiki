@@ -29,7 +29,7 @@ JSE.run(1,JSE.logging.DEBUG)
 ```
 
 
-_[Back to top :arrow_up_small: ](https://github.com/j0yu/JSE/wiki/Commands#contents)_
+_[Back to top :arrow_up_small: (may need to refresh)](https://github.com/j0yu/JSE/wiki/Commands#contents)_
 
 ---
 
@@ -44,7 +44,7 @@ Parameter | Value | Usage
 `loggingLevel` (integer) | 20 (default, [enumerated as INFO](https://docs.python.org/2/library/logging.html#logging-levels)) | Amount of output messages the script editor should print to [cmdScrollFieldReporter or script output](http://help.autodesk.com/cloudhelp/2015/ENU/Maya-Tech-Docs/CommandsPython/cmdScrollFieldReporter.html). The various "severity" levels [can be found here](https://docs.python.org/2/library/logging.html#logging-levels) 
 
 
-_[Back to top :arrow_up_small: ](https://github.com/j0yu/JSE/wiki/Commands#contents)_
+_[Back to top :arrow_up_small: (may need to refresh)](https://github.com/j0yu/JSE/wiki/Commands#contents)_
 
 ---
 
@@ -57,7 +57,7 @@ Severity Level (examples) | What happens
 `10` or `JSE.logging.DEBUG` | Messages of severity level of `DEBUG` or higher is output, which there are a boat load of in order to help debug
 
 
-_[Back to top :arrow_up_small: ](https://github.com/j0yu/JSE/wiki/Commands#contents)_
+_[Back to top :arrow_up_small: (may need to refresh)](https://github.com/j0yu/JSE/wiki/Commands#contents)_
 
 ---
 
@@ -68,13 +68,20 @@ import JSE
 JSE.wipeOptionVars()
 ```
 
+This wipes the [variables that are stored by Maya](http://help.autodesk.com/cloudhelp/2015/ENU/Maya-Tech-Docs/CommandsPython/optionVar.html) that belongs to JSE. These variables/settings include things such as the **tab labels**, **tab's file location**, **tab language/purpose** (Python, MEL, Expressions), etc. that are similar to those used by the default Maya script editor. Search for `c.optionVar(` in the `JSE.py` for usage examples. 
+
 #####WipeJSEfiles:
 ```python
 import JSE
 JSE.wipeJSEfiles()
 ```
 
+This wipes the files in `maya/20XX(-x64)/prefs/JSE/` that are used by JSE i.e. the **text buffers** and **output snapshots**. This may be of help when debugging and trying to simulate a clean install/first run of JSE.
+
+
 #####Reload JSE Module:
 ```python
 reload(JSE)
 ```
+
+This reloads the JSE Module (
