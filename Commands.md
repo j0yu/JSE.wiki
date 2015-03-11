@@ -1,3 +1,11 @@
+# Contents
+1. **[Launch Scripts]()**
+   1. [Parameters for `run()` explained]()
+   1. [Severity Levels examples]()
+1. **[Debug Scripts/Functions]()**
+   1. [Parameters for `run()` explained]()
+   1. [Severity Levels examples]()
+
 # Launch Scripts
 #####Standard windowed
 ```python
@@ -20,7 +28,9 @@ import JSE
 JSE.run(1,JSE.logging.DEBUG)
 ```
 
-### Parameters for `run()`
+---
+
+### Parameters for `run()` explained
 
 The `run()` command takes 2 parameters, i.e. `run(isDockable, loggingLevel)`:
 
@@ -30,7 +40,7 @@ Parameter | Value | Usage
  | True |  Attaches the custom UI window in a [dockable control](http://help.autodesk.com/cloudhelp/2015/ENU/Maya-Tech-Docs/CommandsPython/dockControl.html) within the Maya application which can be snapped into the main interface's window (behaving much like, for example, the attribute editor)
 `loggingLevel` (integer) | 20 (default, [enumerated as INFO](https://docs.python.org/2/library/logging.html#logging-levels)) | Amount of output messages the script editor should print to [cmdScrollFieldReporter or script output](http://help.autodesk.com/cloudhelp/2015/ENU/Maya-Tech-Docs/CommandsPython/cmdScrollFieldReporter.html). The various "severity" levels [can be found here](https://docs.python.org/2/library/logging.html#logging-levels) 
 
-###Severity Levels examples
+### Severity Levels examples
 Generally in my code, I use the "worded" severity levels e.g. `JSE.logging.ERROR` rather than `40` for readability. I used the logger to help me debug, passing in `JSE.logging.DEBUG` severity to see debug messages when I want to test code and `JSE.logging.INFO` to turn it off i.e. for typical user usage.
 
 Severity Level (examples) | What happens
