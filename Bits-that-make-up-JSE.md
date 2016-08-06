@@ -12,7 +12,7 @@ JSE is made up of the following
 
 Let's break down what I mean by each.
 
-## JSE Maya instance
+## JSE Maya Manager
 
 **Rule**
 - Only **1** permitted **per each Maya session**, at any time
