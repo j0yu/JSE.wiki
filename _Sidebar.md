@@ -12,3 +12,4 @@
 * [_Keyboard Shortcut setup_](https://github.com/j0yu/JSE/wiki/Keyboard-Shortcut)
 
 ### :mortar_board: [Theory and concepts](https://github.com/j0yu/JSE/wiki/Theory-and-Concepts)
+* [Bits that make up JSE](https://github.com/j0yu/JSE/wiki/Bits-that-make-up-JSE)
