@@ -10,3 +10,5 @@
    * [Debug] (https://github.com/j0yu/JSE/wiki/Commands#wrench-debug-wrench)
 * [_Shelf Item Set-up/Usage_](https://github.com/j0yu/JSE/wiki/Shelf-Item)
 * [_Keyboard Shortcut setup_](https://github.com/j0yu/JSE/wiki/Keyboard-Shortcut)
+
+### :mortar_board: [Theory and concepts](https://github.com/j0yu/JSE/wiki/Theory-and-Concepts)
